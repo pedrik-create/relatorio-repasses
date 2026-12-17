@@ -10,11 +10,11 @@ Calculadora de salário líquido a pagar considerando dias trabalhados, bonifica
   Nesse momento você pode cadastrar novos colaboradores e seguir os passos de cadastramento ou seguir para a geração do relatório de repasses, que culiminará com um arquivo .txt com o resumo de valores por colaborador e informações de transferência, que pode por exemplo ser encaminhado para o setor financeiro da sua organização.
 
 ## Atenção: 
-###1. Limitações do Código: 
+### 1. Limitações do Código: 
 - O código considera que todos os trabalhadores possuem a mesma quantidade de dias úteis de trabalho no mês. Esse cenário não reflete a realidade de todas as empresas brasileiras e por isso o critério deve ser analisado com atenção antes de usar;
 - Os descontos são sempre processados em porcentagem enquanto a bonificação é sempre em valor.
 
-###2. Caminho para Armazenar o Relatório:
+### 2. Caminho para Armazenar o Relatório:
 Para que seja possível salvar o relatório, será necessário alterar a váriavel "caminho_saida", inserindo o caminho correto que o código precisará percorrer para chegar ao resultado desejado. 
 
 ## Como Executar:
