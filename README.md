@@ -8,7 +8,7 @@ Calculadora de salário líquido a pagar considerando dias trabalhados, bonifica
 ## Funcionamento:
   Ao executar o código, a calculadora solicitará para que preencha o mês, o ano e a quantidade de dias úteis do exercício; 
   Em seguida ele seguirá para o cadastro do trabalhador em que solicitará o nome, a Chave Pix para transferência, os dias de fato trabalhados, a taxa em % dos descontos de INSS, Transporte e IRPF e o valor de bonificação, analisados de maneira individual; 
-  Nesse momento você pode cadastrar novos colaboradores e seguir os passos de cadastramento ou seguir para a geração do relatório de repasses, que culiminará com um arquivo .txt com o resumo de valores por colaborador e informações de transferência, que pode por exemplo ser encaminhado para o setor financeiro da sua organização.
+  Nesse momento você pode cadastrar novos colaboradores e seguir os passos de cadastramento ou não e assim seguir para a geração do relatório de repasses, que culiminará com um arquivo .txt com o resumo de valores por colaborador e informações de transferência, que pode por exemplo ser encaminhado para o setor financeiro da sua organização.
   
 ---
 ## Atenção: 
@@ -21,3 +21,9 @@ Para que seja possível salvar o relatório, será necessário alterar a váriav
 
 ---
 ## Como Executar:
+
+1. Baixar ou clonar o repositório
+2. Utilizar o terminal para abrir o repositório 
+3. Utilizar o comando chmod +x executor.sh para torná-lo executável 
+4. Utilizar o comando chmod +x calculadora.py para torná-lo executável 
+5. Utilizar o comando ./executor.sh para executá-lo
